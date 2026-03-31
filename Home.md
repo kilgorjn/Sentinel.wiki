@@ -1,4 +1,5 @@
 # Sentinel — Financial News Monitor
+_Created by AI, ran by AI_
 
 Monitors financial news feeds, classifies articles by market impact using a local Ollama LLM, and fires alerts when a burst of high-impact events is detected. Designed to give brokerage ops teams advance warning before login volume spikes hit.
 
